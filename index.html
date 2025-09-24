@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevJobs - Tech Job Listings</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="site-name">
+            <a href="#">DevJobs</a>
+        </div>
+        <nav class="nav-links">
+            <a href="#">Post a Job</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <aside class="filter-sidebar">
+            <div class="filter-section">
+                <h3>Location</h3>
+                <div class="filter-group">
+                    <label><input type="checkbox" name="location" value="remote"> Remote</label>
+                    <label><input type="checkbox" name="location" value="san-francisco"> San Francisco</label>
+                    <label><input type="checkbox" name="location" value="new-york"> New York</label>
+                    <label><input type="checkbox" name="location" value="london"> London</label>
+                </div>
+            </div>
+            
+            <div class="filter-section">
+                <h3>Role</h3>
+                <div class="filter-group">
+                    <label><input type="checkbox" name="role" value="frontend"> Frontend Developer</label>
+                    <label><input type="checkbox" name="role" value="backend"> Backend Developer</label>
+                    <label><input type="checkbox" name="role" value="fullstack"> Full-Stack Developer</label>
+                    <label><input type="checkbox" name="role" value="devops"> DevOps Engineer</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Tech Stack</h3>
+                <div class="filter-group">
+                    <label><input type="checkbox" name="tech" value="react"> React</label>
+                    <label><input type="checkbox" name="tech" value="angular"> Angular</label>
+                    <label><input type="checkbox" name="tech" value="vue"> Vue.js</label>
+                    <label><input type="checkbox" name="tech" value="nodejs"> Node.js</label>
+                    <label><input type="checkbox" name="tech" value="python"> Python</label>
+                    <label><input type="checkbox" name="tech" value="html-css"> HTML/CSS</label>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Experience</h3>
+                <div class="filter-group">
+                    <select>
+                        <option value="">All</option>
+                        <option value="junior">Junior</option>
+                        <option value="mid">Mid-Level</option>
+                        <option value="senior">Senior</option>
+                    </select>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="search-bar-container">
+                <input type="text" placeholder="Search for jobs by title, company, or skills...">
+            </div>
+
+            <section class="job-cards-grid">
+                <div class="job-card">
+                    <div class="job-info">
+                        <span class="company-location">Google • Mountain View, CA</span>
+                        <h2 class="job-title">Senior Frontend Engineer</h2>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-info">
+                        <span class="company-location">Stripe • Remote</span>
+                        <h2 class="job-title">Full-Stack Developer</h2>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">React</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-info">
+                        <span class="company-location">Netflix • Los Gatos, CA</span>
+                        <h2 class="job-title">DevOps Engineer</h2>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">AWS</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Kubernetes</span>
+                    </div>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+                
+                <div class="job-card">
+                    <div class="job-info">
+                        <span class="company-location">Apple • Cupertino, CA</span>
+                        <h2 class="job-title">iOS Developer</h2>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">Swift</span>
+                        <span class="tag">Objective-C</span>
+                        <span class="tag">UX/UI</span>
+                    </div>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-info">
+                        <span class="company-location">Microsoft • Redmond, WA</span>
+                        <h2 class="job-title">Backend Engineer</h2>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Django</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+
+                <div class="job-card">
+                    <div class="job-info">
+                        <span class="company-location">Amazon • Seattle, WA</span>
+                        <h2 class="job-title">Data Scientist</h2>
+                    </div>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">R</span>
+                        <span class="tag">Machine Learning</span>
+                    </div>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+
+            </section>
+        </main>
+    </div>
+</body>
+</html>
